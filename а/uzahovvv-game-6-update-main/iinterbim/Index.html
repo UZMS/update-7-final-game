@@ -8,7 +8,7 @@
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { overflow: hidden; background: #050505; }
         canvas { display: block; }
-        
+
         #blocker {
             position: fixed; top: 0; left: 0; width: 100%; height: 100%;
             background: rgba(0,0,0,0.7); display: flex;
@@ -23,11 +23,11 @@
             position: fixed; top: 0; left: 0; width: 100%; height: 100%;
             pointer-events: none; z-index: 50;
             /* Тёмный градиентный фон с лёгким шумом - ослаблен */
-            background: 
+            background:
                 radial-gradient(ellipse at center, rgba(30,35,40,0.18) 0%, rgba(10,12,15,0.36) 60%, rgba(5,5,8,0.54) 100%),
                 linear-gradient(to bottom, rgba(20,22,25,0.09) 0%, transparent 30%, transparent 70%, rgba(15,18,22,0.12) 100%);
         }
-        
+
         /* Виньетирование - мягкое затемнение по краям - ослаблено до 60% */
         #bodycam-overlay::after {
             content: '';
@@ -133,7 +133,7 @@
         #lens-border {
             position: fixed; top: 0; left: 0; width: 100%; height: 100%;
             pointer-events: none; z-index: 51;
-            box-shadow: 
+            box-shadow:
                 inset 0 0 192px rgba(0,0,0,0.57),
                 inset 0 0 96px rgba(0,0,0,0.51),
                 inset 0 0 48px rgba(0,0,0,0.36);
@@ -380,7 +380,7 @@
             height: 100%;
             border-radius: 50%;
             background: radial-gradient(ellipse at center, #f5f0e8 0%, #e8dfd0 40%, #d4c4a8 100%);
-            box-shadow: 
+            box-shadow:
                 inset 0 0 15px rgba(0, 0, 0, 0.3),
                 inset 2px 2px 5px rgba(0, 0, 0, 0.2),
                 0 0 10px rgba(0, 0, 0, 0.5),
@@ -398,7 +398,7 @@
             height: 100%;
             border-radius: 50%;
             opacity: 0;
-            background: 
+            background:
                 radial-gradient(ellipse at 30% 40%, rgba(255, 80, 80, 0.3) 0%, transparent 50%),
                 radial-gradient(ellipse at 70% 60%, rgba(255, 60, 60, 0.2) 0%, transparent 40%),
                 radial-gradient(ellipse at 50% 20%, rgba(255, 100, 100, 0.15) 0%, transparent 45%);
@@ -419,7 +419,7 @@
             top: 50%;
             left: 50%;
             transform: translate(-50%, -50%);
-            box-shadow: 
+            box-shadow:
                 inset 0 0 8px rgba(0, 0, 0, 0.4),
                 0 0 8px rgba(0, 255, 136, 0.4),
                 0 0 3px rgba(0, 0, 0, 0.3);
@@ -453,7 +453,7 @@
             background: rgba(255, 255, 255, 0.9);
             top: 25%;
             left: 30%;
-            box-shadow: 
+            box-shadow:
                 2px 2px 4px rgba(255, 255, 255, 0.3),
                 inset 0 0 3px rgba(255, 255, 255, 0.5);
         }
@@ -510,7 +510,7 @@
         }
 
         #eye-tracker.angry .eye-socket {
-            box-shadow: 
+            box-shadow:
                 inset 0 0 20px rgba(100, 0, 0, 0.3),
                 inset 2px 2px 5px rgba(0, 0, 0, 0.3),
                 0 0 15px rgba(100, 0, 0, 0.3),
@@ -672,11 +672,11 @@
 
         @keyframes hudChromaticFlicker {
             0% { opacity: 0.3; }
-            25% { 
+            25% {
                 opacity: 0.2;
                 box-shadow: -3px 0 0 rgba(255, 0, 0, 0.3), 3px 0 0 rgba(0, 0, 255, 0.3);
             }
-            50% { 
+            50% {
                 opacity: 0.15;
                 box-shadow: 2px 0 0 rgba(255, 0, 0, 0.2), -2px 0 0 rgba(0, 0, 255, 0.2);
             }
@@ -1316,14 +1316,14 @@
         <div class="hud-film-grain"></div>
         <div class="hud-brightness-flicker"></div>
         <div class="hud-crt-curvature"></div>
-        
+
         <!-- Glitch Effects -->
         <div class="hud-vhs-glitch" id="hud-vhs-glitch"></div>
         <div class="hud-chromatic" id="hud-chromatic"></div>
-        
+
         <!-- Entrance Flash -->
         <div class="hud-entrance-flash" id="hud-entrance-flash"></div>
-        
+
         <!-- LAPD Watermark -->
         <div class="hud-lapd-watermark">
             <svg viewBox="0 0 200 200" fill="none" stroke="#3a6a3a" stroke-width="0.5">
@@ -1336,7 +1336,7 @@
                 <line x1="150" y1="100" x2="180" y2="100"/>
             </svg>
         </div>
-        
+
         <!-- Main Content -->
         <div id="hud-content-layer">
             <!-- Decorative Crosshairs -->
@@ -1344,13 +1344,13 @@
             <div class="hud-crosshair-deco hud-deco-tr"></div>
             <div class="hud-crosshair-deco hud-deco-bl"></div>
             <div class="hud-crosshair-deco hud-deco-br"></div>
-            
+
             <!-- Top Left -->
             <div class="hud-top-left">
                 <div class="hud-dept-label">POLICE DEPARTMENT</div>
                 <div class="hud-serial-number">412-RAY-0192</div>
             </div>
-            
+
             <!-- Top Right -->
             <div class="hud-top-right">
                 <div class="hud-main-title">警察LAPD</div>
@@ -1370,7 +1370,7 @@
                     <div class="hud-file-number">N8-FBA71527</div>
                 </div>
             </div>
-            
+
             <!-- Bottom Left - Portrait -->
             <div class="hud-bottom-left">
                 <div class="hud-portrait-frame">
@@ -1384,7 +1384,7 @@
                 <div class="hud-name-label">NAME</div>
                 <div class="hud-name-value">MARLA ROWE</div>
             </div>
-            
+
             <!-- Bottom Right - Data Table -->
             <div class="hud-bottom-right">
                 <div class="hud-data-panel">
@@ -1414,11 +1414,11 @@
                     </div>
                 </div>
             </div>
-            
+
             <!-- Close Hint -->
             <div class="hud-close-hint">Press TAB to close</div>
         </div>
-        
+
         <!-- Status Bar -->
         <div class="hud-status-bar">
             <div class="hud-status-left">
@@ -1517,12 +1517,12 @@
             maxDuration: 0.15, // длительность тряски
             maxIntensity: 0.008, // сила тряски
             currentOffset: new THREE.Vector2(0, 0),
-            
+
             trigger: function(intensity, duration) {
                 this.intensity = intensity || this.maxIntensity;
                 this.duration = duration || this.maxDuration;
             },
-            
+
             update: function(deltaTime) {
                 if (this.duration > 0) {
                     this.duration -= deltaTime;
@@ -1534,7 +1534,7 @@
                     this.currentOffset.set(0, 0);
                 }
             },
-            
+
             getOffset: function() {
                 return this.currentOffset;
             }
@@ -1545,13 +1545,13 @@
             active: false,
             intensity: 0,
             duration: 0.05,
-            
+
             trigger: function() {
                 this.active = true;
                 this.intensity = 1.0;
                 this.duration = 0.05;
             },
-            
+
             update: function(deltaTime) {
                 if (this.active) {
                     this.duration -= deltaTime;
@@ -1611,11 +1611,11 @@
             const fill = document.getElementById('stamina-fill');
             const label = document.getElementById('stamina-label');
             const sprintIndicator = document.getElementById('sprint-indicator');
-            
+
             const isActive = state.isSprinting && isMoving;
             const isInAir = isJumping;
             const shouldShow = isActive || isInAir;
-            
+
             // Обновляем только если значение изменилось
             if (shouldShow !== staminaUIState.visible) {
                 staminaUIState.visible = shouldShow;
@@ -1635,13 +1635,13 @@
                     sprintIndicator.classList.remove('visible');
                 }
             }
-            
+
             const percent = Math.round((stamina.current / stamina.max) * 100);
             if (percent !== staminaUIState.width) {
                 staminaUIState.width = percent;
                 fill.style.width = percent + '%';
             }
-            
+
             const isLow = percent < 25;
             if (isLow !== staminaUIState.isLow) {
                 staminaUIState.isLow = isLow;
@@ -1666,10 +1666,10 @@
         const scene = new THREE.Scene();
         // Туман - более тёмный и атмосферный, не "бетонная стена"
         scene.fog = new THREE.FogExp2(0x2a2f35, 0.012);
-        
+
         // Тёмный градиентный фон вместо яркого дневного неба
         scene.background = new THREE.Color(0x1a1e22);
-        
+
         // Днём луна и звёзды скрыты (не видны при дневном освещении)
         // Луна - визуальный диск (скрыта днём)
         const moonGeometry = new THREE.SphereGeometry(8, 16, 16);
@@ -1680,7 +1680,7 @@
         const moonMesh = new THREE.Mesh(moonGeometry, moonMaterial);
         moonMesh.position.set(-50, 100, -50);
         scene.add(moonMesh);
-        
+
         // Свечение вокруг луны (скрыто днём)
         const moonGlowGeometry = new THREE.SphereGeometry(12, 16, 16);
         const moonGlowMaterial = new THREE.MeshBasicMaterial({
@@ -1693,31 +1693,31 @@
         const moonGlow = new THREE.Mesh(moonGlowGeometry, moonGlowMaterial);
         moonGlow.position.copy(moonMesh.position);
         scene.add(moonGlow);
-        
+
         // Звёзды скрыты днём
         const starsGeometry = new THREE.BufferGeometry();
         const starsCount = 2000;
         const positions = new Float32Array(starsCount * 3);
         const colors = new Float32Array(starsCount * 3);
-        
+
         for (let i = 0; i < starsCount * 3; i += 3) {
             const radius = 200 + Math.random() * 200;
             const theta = Math.random() * Math.PI * 2;
             const phi = Math.random() * Math.PI;
-            
+
             positions[i] = radius * Math.sin(phi) * Math.cos(theta);
             positions[i + 1] = radius * Math.cos(phi);
             positions[i + 2] = radius * Math.sin(phi) * Math.sin(theta);
-            
+
             const brightness = 0.5 + Math.random() * 0.5;
             colors[i] = brightness;
             colors[i + 1] = brightness;
             colors[i + 2] = brightness + 0.1;
         }
-        
+
         starsGeometry.setAttribute('position', new THREE.BufferAttribute(positions, 3));
         starsGeometry.setAttribute('color', new THREE.BufferAttribute(colors, 3));
-        
+
         const starsMaterial = new THREE.PointsMaterial({
             size: 0.7,
             vertexColors: true,
@@ -1726,7 +1726,7 @@
             fog: true,
             visible: false // Скрываем звёзды днём
         });
-        
+
         const stars = new THREE.Points(starsGeometry, starsMaterial);
         scene.add(stars);
 
@@ -1743,7 +1743,7 @@
         viewmodel.add(gunContainer);
         let isReloading = false;
         let isGunHolstered = false;
-        
+
         // ========== EASING FUNCTIONS ==========
         const easing = {
             easeInOutCubic: t => t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2,
@@ -1772,24 +1772,24 @@
             holsterProgress: 0,
             holsterDuration: 0.5,
             holsterPhase: 'idle', // 'idle', 'drawing', 'holstering'
-            
+
             // Reload animation state - быстрая перезарядка в боковом положении
             reloadProgress: 0,
             reloadDuration: 2.0,
             reloadPhase: 'idle', // 'idle', 'reloading'
-            
+
             // Target positions
             basePosition: new THREE.Vector3(0.25, -0.3, -0.4),
             baseRotation: new THREE.Euler(Math.PI / 2, -Math.PI / 30, Math.PI / 15),
             holsteredPosition: new THREE.Vector3(0.35, -0.5, -0.3),
             holsteredRotation: new THREE.Euler(Math.PI / 2 + 0.2, -Math.PI / 20, Math.PI / 12),
-            
+
             // Позиции для плавной перезарядки в боковом положении
             reloadCheckPosition: new THREE.Vector3(0.35, -0.35, -0.35),
             reloadCheckRotation: new THREE.Euler(Math.PI / 2 + 0.3, -Math.PI / 6, Math.PI / 6),
             reloadMagPosition: new THREE.Vector3(0.4, -0.4, -0.25),
             reloadMagRotation: new THREE.Euler(Math.PI / 2 + 0.2, -Math.PI / 5, Math.PI / 5),
-            
+
             update: function(deltaTime) {
                 // Holster animation - плавная как доставание
                 if (this.holsterPhase === 'drawing') {
@@ -1805,7 +1805,7 @@
                         this.holsterPhase = 'idle';
                     }
                 }
-                
+
                 // Reload animation - плавная перезарядка
                 if (this.reloadPhase === 'reloading') {
                     this.reloadProgress += deltaTime / this.reloadDuration;
@@ -1814,31 +1814,31 @@
                         this.reloadPhase = 'idle';
                     }
                 }
-                
+
                 this.applyTransforms();
             },
-            
+
             applyTransforms: function() {
                 // Если ADS активен и нет активной анимации перезарядки - не трогаем позицию (ADS управляет)
                 if (ads.isAiming && this.reloadPhase !== 'reloading') {
                     return; // ADS управляет позицией пистолета
                 }
-                
+
                 // Если нет активной анимации - не трогаем позицию (weaponSway управляет)
                 if (this.reloadPhase !== 'reloading' && this.holsterPhase === 'idle' && !isGunHolstered) {
                     return; // Выходим, пусть weaponSway управляет пистолетом
                 }
-                
+
                 let targetPos = this.basePosition.clone();
                 let targetRot = this.baseRotation.clone();
-                
+
                 // Apply holster animation - плавная как доставание (зеркально)
                 if (this.holsterPhase !== 'idle' || isGunHolstered) {
                     const holsterT = isGunHolstered ? 1 : easing.easeInOutCubic(this.holsterProgress);
                     const holsteredT = isGunHolstered ? 1 : holsterT;
-                    
+
                     targetPos.lerp(this.holsteredPosition, holsteredT);
-                    
+
                     // Smooth rotation interpolation
                     const qx = new THREE.Quaternion();
                     const qy = new THREE.Quaternion();
@@ -1847,17 +1847,17 @@
                     qx.slerp(qy, holsteredT);
                     targetRot.setFromQuaternion(qx);
                 }
-                
+
                 // Apply reload animation - ПЛАВНАЯ как у гангстеров
                 if (this.reloadPhase === 'reloading') {
                     const reloadT = this.reloadProgress;
-                    
+
                     // Фаза 1: Опускаем пистолет и проверяем магазин (0-0.3)
                     if (reloadT < 0.3) {
                         const t = reloadT / 0.3;
                         const easedT = easing.easeInOutCubic(t);
                         targetPos.lerp(this.reloadCheckPosition, easedT);
-                        
+
                         const q1 = new THREE.Quaternion();
                         const q2 = new THREE.Quaternion();
                         q1.setFromEuler(this.baseRotation);
@@ -1870,7 +1870,7 @@
                         const t = (reloadT - 0.3) / 0.2;
                         const easedT = easing.easeInOutCubic(t);
                         targetPos.lerp(this.reloadMagPosition, easedT * 0.3);
-                        
+
                         const q1 = new THREE.Quaternion();
                         const q2 = new THREE.Quaternion();
                         q1.setFromEuler(this.reloadCheckRotation);
@@ -1883,7 +1883,7 @@
                         const t = (reloadT - 0.5) / 0.2;
                         const easedT = easing.easeInOutCubic(t);
                         targetPos.lerp(this.reloadCheckPosition, easedT);
-                        
+
                         const q1 = new THREE.Quaternion();
                         const q2 = new THREE.Quaternion();
                         q1.setFromEuler(this.reloadMagRotation);
@@ -1896,7 +1896,7 @@
                         const t = (reloadT - 0.7) / 0.3;
                         const easedT = easing.easeInOutCubic(t);
                         targetPos.lerp(this.basePosition, easedT);
-                        
+
                         const q1 = new THREE.Quaternion();
                         const q2 = new THREE.Quaternion();
                         q1.setFromEuler(this.reloadCheckRotation);
@@ -1905,37 +1905,37 @@
                         targetRot.setFromQuaternion(q1);
                     }
                 }
-                
+
                 // Apply to gun container - плавное движение
                 gunContainer.position.lerp(targetPos, 0.2);
-                
+
                 const currentQ = new THREE.Quaternion().setFromEuler(gunContainer.rotation);
                 const targetQ = new THREE.Quaternion().setFromEuler(targetRot);
                 currentQ.slerp(targetQ, 0.2);
                 gunContainer.rotation.setFromQuaternion(currentQ);
             },
-            
+
             draw: function() {
                 if (this.holsterPhase === 'idle' && !isGunHolstered) {
                     this.holsterPhase = 'drawing';
                     this.holsterProgress = 0;
                 }
             },
-            
+
             holster: function() {
                 if (this.holsterPhase === 'idle' && !isGunHolstered) {
                     this.holsterPhase = 'holstering';
                     this.holsterProgress = 1;
                 }
             },
-            
+
             startReload: function() {
                 if (this.reloadPhase === 'idle') {
                     this.reloadPhase = 'reloading';
                     this.reloadProgress = 0;
                 }
             },
-            
+
             endReload: function() {
                 this.reloadPhase = 'idle';
                 this.reloadProgress = 1;
@@ -1948,32 +1948,32 @@
         // ========== AIM DOWN SIGHTS (ADS) SYSTEM ==========
         const ads = {
             isAiming: false,
-            
+
             // Базовая позиция (от бедра) — берётся из viewmodel при загрузке
             basePosition: new THREE.Vector3(0.25, -0.3, -0.4),
             baseRotation: new THREE.Euler(Math.PI / 2, -Math.PI / 30, Math.PI / 15),
-            
+
             // Целевые параметры для viewmodel при ADS (те же координаты, что и базовая позиция)
             // Пистолет остаётся в том же положении, просто viewmodel перемещается в центр
             targetPosition: new THREE.Vector3(0.25, -0.3, -0.4),
             targetRotation: new THREE.Euler(Math.PI / 2, -Math.PI / 30, Math.PI / 15),
-            
+
             lerpSpeed: 12.0,
             crosshairElement: null,
             initialized: true,
-            
+
             init: function() {
                 this.crosshairElement = document.getElementById('crosshair');
                 this.initialized = true;
             },
-            
+
             setBasePosition: function(pos, rot) {
                 this.basePosition.copy(pos);
                 this.baseRotation.copy(rot);
                 this.targetPosition.copy(pos);
                 this.targetRotation.copy(rot);
             },
-            
+
             enterAim: function() {
                 if (!state.isSprinting && !isReloading && !isGunHolstered && gunModel) {
                     this.isAiming = true;
@@ -1982,37 +1982,37 @@
                     }
                 }
             },
-            
+
             exitAim: function() {
                 this.isAiming = false;
                 if (this.crosshairElement) {
                     this.crosshairElement.style.display = 'block';
                 }
             },
-            
+
             forceExit: function() {
                 this.isAiming = false;
                 if (this.crosshairElement) {
                     this.crosshairElement.style.display = 'block';
                 }
             },
-            
+
             update: function(deltaTime) {
                 if (!this.initialized) return;
-                
+
                 const targetPos = this.isAiming ? this.targetPosition : this.basePosition;
                 const targetRot = this.isAiming ? this.targetRotation : this.baseRotation;
-                
+
                 // Плавная интерполяция позиции viewmodel
                 viewmodel.position.lerp(targetPos, this.lerpSpeed * deltaTime);
-                
+
                 // Плавная интерполяция поворота viewmodel
                 const currentQ = new THREE.Quaternion().setFromEuler(viewmodel.rotation);
                 const targetQ = new THREE.Quaternion().setFromEuler(targetRot);
                 currentQ.slerp(targetQ, this.lerpSpeed * deltaTime);
                 viewmodel.rotation.setFromQuaternion(currentQ);
             },
-            
+
             isAimingDownSights: function() {
                 return this.isAiming;
             }
@@ -2026,20 +2026,20 @@
             positionOffsetScale: 0.04,
             followSpeed: 8.0,
             followSmoothing: 0.12,
-            
+
             // Jump animation
             jumpKickOffsetY: -0.06,
             jumpKickPitch: 0.08,
             jumpKickRoll: 0.05,
             jumpReturnSpeed: 5.0,
-            
+
             // Recoil animation - enhanced for realism
             recoilKickBack: 0.08,
             recoilPitchUp: 0.12,
             recoilRollRight: 0.06,
             recoilReturnSpeed: 12.0,
             recoilSmoothing: 0.15,
-            
+
             // Current state
             currentYawOffset: 0,
             currentPitchOffset: 0,
@@ -2055,7 +2055,7 @@
             jumpTriggered: false,
             basePosition: new THREE.Vector3(0, 0, 0),
             baseRotation: new THREE.Euler(0, 0, 0),
-            
+
             // Walking/Running bob animation
             walkBobPhase: 0,
             runBobPhase: 0,
@@ -2066,21 +2066,21 @@
             currentBobY: 0,
             currentBobX: 0,
             currentBobRotate: 0,
-            
+
             // Stamina-based sway/shake
             staminaShakeIntensity: 0,
             staminaShakePhase: 0,
-            
+
             // Smooth sway offsets
             swayOffset: new THREE.Vector3(0, 0, 0),
             swayRotOffset: new THREE.Euler(0, 0, 0),
-            
+
             // Target values for smooth interpolation
             targetMaxYaw: 4.0,
             targetMaxPitch: 3.0,
             targetFollowSpeed: 8.0,
             targetPositionScale: 0.04,
-            
+
             // Sprint-specific animation
             sprintSwayIntensity: 0,
             sprintSwayPhase: 0,
@@ -2112,14 +2112,14 @@
                 this.targetFollowSpeed = movement.pistolFollowSpeedNormal;
                 this.targetPositionScale = 0.04;
             },
-            
+
             setRunningParams: function() {
                 this.targetMaxYaw = 7.0;
                 this.targetMaxPitch = 5.0;
                 this.targetFollowSpeed = movement.pistolFollowSpeed;
                 this.targetPositionScale = 0.07;
             },
-            
+
             setAimingParams: function() {
                 this.targetMaxYaw = 1.0;
                 this.targetMaxPitch = 0.8;
@@ -2130,21 +2130,21 @@
             update: function(deltaTime, cameraYaw, cameraPitch, isJumping, isSprinting, currentStamina) {
                 // Update target parameters smoothly
                 this.updateTargetParams(deltaTime);
-                
+
                 // Calculate head bob from movement
                 if (isMoving && !isJumping) {
                     const bobMultiplier = isSprinting ? 1.8 : 1.0;
                     const bobFreq = isSprinting ? this.runBobFrequency : this.walkBobFrequency;
                     const bobIntensity = isSprinting ? this.runBobIntensity : this.walkBobIntensity;
-                    
+
                     this.walkBobPhase += deltaTime * bobFreq * bobMultiplier;
-                    
+
                     // Vertical bob (sin wave)
                     this.currentBobY = Math.sin(this.walkBobPhase) * bobIntensity;
-                    
+
                     // Horizontal bob (cos wave, half frequency for natural feel)
                     this.currentBobX = Math.cos(this.walkBobPhase * 0.5) * bobIntensity * 0.5;
-                    
+
                     // Rotational bob (slight tilt)
                     this.currentBobRotate = Math.sin(this.walkBobPhase * 0.7) * bobIntensity * 0.3;
                 } else {
@@ -2154,7 +2154,7 @@
                     this.currentBobX *= bobDecay;
                     this.currentBobRotate *= bobDecay;
                 }
-                
+
                 // Calculate stamina-based shake
                 if (isSprinting && isMoving && currentStamina < 30) {
                     const shakeAmount = (30 - currentStamina) / 30; // 0 to 1
@@ -2163,7 +2163,7 @@
                 } else {
                     this.staminaShakeIntensity *= Math.exp(-5 * deltaTime);
                 }
-                
+
                 // Calculate sprint-specific sway
                 if (isSprinting && isMoving) {
                     this.sprintSwayPhase += deltaTime * 10;
@@ -2220,7 +2220,7 @@
                 // Calculate stamina shake offset
                 const staminaShakeX = Math.sin(this.staminaShakePhase) * this.staminaShakeIntensity;
                 const staminaShakeY = Math.cos(this.staminaShakePhase * 1.3) * this.staminaShakeIntensity;
-                
+
                 // Calculate sprint sway offset
                 const sprintSwayX = this.sprintSwayIntensity;
 
@@ -2245,22 +2245,22 @@
                     if (!ads.isAiming) {
                         const basePos = weaponAnimation.basePosition;
                         const baseRot = weaponAnimation.baseRotation;
-                        
+
                         const targetPos = new THREE.Vector3(
                             basePos.x + this.swayOffset.x,
                             basePos.y + this.swayOffset.y,
                             basePos.z + this.swayOffset.z
                         );
-                        
+
                         const targetRot = new THREE.Euler(
                             baseRot.x + this.swayRotOffset.x,
                             baseRot.y + this.swayRotOffset.y,
                             baseRot.z + this.swayRotOffset.z
                         );
-                        
+
                         const t = 1 - Math.exp(-this.followSpeed * deltaTime);
                         gunContainer.position.lerp(targetPos, t);
-                        
+
                         gunContainer.rotation.x += (targetRot.x - gunContainer.rotation.x) * t;
                         gunContainer.rotation.y += (targetRot.y - gunContainer.rotation.y) * t;
                         gunContainer.rotation.z += (targetRot.z - gunContainer.rotation.z) * t;
@@ -2281,55 +2281,55 @@
         const shotgunCooldown = 800;
         let isShotgunActive = false;
         let isShotgunReloading = false;
-        
+
         const shotgunSound = new Audio('звуки/loud-pistol-shot.mp3');
         shotgunSound.volume = 0.6;
-        
+
         const shotgunReloadSound = new Audio('звуки/15545_48428-lq.mp3');
         shotgunReloadSound.volume = 0.6;
-        
+
         let shotgunModel = null;
         let shotgunContainer = new THREE.Object3D();
         viewmodel.add(shotgunContainer);
-        
+
         const shotgunPellets = [];
         const pelletGeometry = new THREE.SphereGeometry(0.015, 4, 4);
         const pelletMaterial = new THREE.MeshBasicMaterial({ color: 0xff8800 });
-        
+
         function shootShotgun() {
             if (!canShootShotgun || isShotgunReloading || shotgunAmmo <= 0 || !isShotgunActive) return;
-            
+
             canShootShotgun = false;
             shotgunAmmo--;
             updateShotgunAmmoDisplay();
-            
+
             shotgunSound.currentTime = 0;
             shotgunSound.play().catch(e => console.log('Shotgun sound failed:', e));
-            
+
             const pelletCount = 8;
             const spreadAngle = 0.08;
-            
+
             for (let i = 0; i < pelletCount; i++) {
                 const pellet = new THREE.Mesh(pelletGeometry, pelletMaterial);
                 const startPos = new THREE.Vector3();
                 camera.getWorldPosition(startPos);
                 const direction = new THREE.Vector3();
                 camera.getWorldDirection(direction);
-                
+
                 direction.x += (Math.random() - 0.5) * spreadAngle;
                 direction.y += (Math.random() - 0.5) * spreadAngle;
                 direction.z += (Math.random() - 0.5) * spreadAngle * 0.5;
                 direction.normalize();
-                
+
                 pellet.position.copy(startPos).add(direction.multiplyScalar(0.5));
                 pellet.userData.velocity = direction.clone().multiplyScalar(bulletSpeed * 0.9);
                 pellet.userData.life = 1.5;
                 pellet.userData.isShotgunPellet = true;
-                
+
                 scene.add(pellet);
                 shotgunPellets.push(pellet);
             }
-            
+
             const flashIntensity = state.isSprinting ? 5 : 3;
             const flash = new THREE.PointLight(0xff6600, flashIntensity, 8);
             const flashPos = new THREE.Vector3();
@@ -2337,27 +2337,27 @@
             flash.position.copy(flashPos);
             scene.add(flash);
             setTimeout(() => scene.remove(flash), 80);
-            
+
             weaponSway.applyRecoil();
             weaponSway.currentRecoilZ += 0.12;
             weaponSway.currentRecoilPitch += 0.15;
             weaponSway.currentRecoilRoll += (Math.random() - 0.5) * 0.1;
-            
+
             screenShake.trigger(0.02, 0.2);
             muzzleFlash.trigger();
-            
+
             setTimeout(() => { canShootShotgun = true; }, shotgunCooldown);
         }
-        
+
         function reloadShotgun() {
             if (isShotgunReloading || shotgunAmmo === shotgunMaxAmmo || !isShotgunActive) return;
-            
+
             isShotgunReloading = true;
             showNotification('SHOTGUN RELOADING...');
-            
+
             shotgunReloadSound.currentTime = 0;
             shotgunReloadSound.play().catch(e => console.log('Shotgun reload sound failed:', e));
-            
+
             setTimeout(() => {
                 shotgunAmmo = shotgunMaxAmmo;
                 isShotgunReloading = false;
@@ -2365,17 +2365,17 @@
                 showNotification('SHOTGUN RELOADED');
             }, 2500);
         }
-        
+
         function updateShotgunAmmoDisplay() {
             const ammoEl = document.getElementById('ammo-display');
             if (ammoEl && isShotgunActive) {
                 ammoEl.textContent = shotgunAmmo + ' / ' + shotgunMaxAmmo;
             }
         }
-        
+
         function toggleWeapon() {
             isShotgunActive = !isShotgunActive;
-            
+
             if (isShotgunActive) {
                 if (gunModel) gunModel.visible = false;
                 if (shotgunModel) shotgunModel.visible = true;
@@ -2389,7 +2389,7 @@
                 updateAmmoDisplay();
                 showNotification('PISTOL EQUIPPED');
             }
-            
+
             console.log('Weapon:', isShotgunActive ? 'SHOTGUN' : 'PISTOL');
         }
         // ========== КОНЕЦ КОДА ДРОБОВИКА ==========
@@ -2403,7 +2403,7 @@
         // Sound
         const pistolSound = new Audio('звуки/loud-pistol-shot.mp3');
         pistolSound.volume = 0.4;
-        
+
         // Звук перезарядки
         const reloadSound = new Audio('звуки/15545_48428-lq.mp3');
         reloadSound.volume = 0.5;
@@ -2418,16 +2418,16 @@
         fatigueSound.volume = 0.5;
         fatigueSound.loop = true;
         let fatigueSoundPlaying = false;
-        
+
         // Пытаемся запустить фоновый звук при первом взаимодействии
         document.addEventListener('click', () => {
             nightAmbience.play().catch(e => console.log('Night ambience autoplay blocked:', e));
         }, { once: true });
-        
+
         document.addEventListener('keydown', () => {
             nightAmbience.play().catch(e => console.log('Night ambience autoplay blocked:', e));
         }, { once: true });
-        
+
         // Запускаем фоновый звук когда игра начинается
         setTimeout(() => {
             nightAmbience.play().catch(e => console.log('Night ambience autoplay blocked:', e));
@@ -2442,19 +2442,19 @@
         function loadSettings() {
             const savedMasterVol = localStorage.getItem('masterVolume');
             const savedSensitivity = localStorage.getItem('mouseSensitivity');
-            
+
             if (savedMasterVol !== null) {
                 masterVolume = parseFloat(savedMasterVol);
                 document.getElementById('masterVolumeSlider').value = masterVolume * 100;
                 document.getElementById('game-masterVolValue').textContent = Math.round(masterVolume * 100) + '%';
             }
-            
+
             if (savedSensitivity !== null) {
                 mouseSensitivityValue = parseFloat(savedSensitivity);
                 document.getElementById('mouseSensitivitySlider').value = mouseSensitivityValue * 100;
                 document.getElementById('game-sensValue').textContent = Math.round(mouseSensitivityValue * 100) + '%';
             }
-            
+
             // Применяем чувствительность мыши
             updateMouseSensitivityInternal();
         }
@@ -2469,12 +2469,12 @@
         function updateMasterVolume(value) {
             masterVolume = value / 100;
             document.getElementById('game-masterVolValue').textContent = value + '%';
-            
+
             // Применяем громкость ко всем звукам
             pistolSound.volume = 0.4 * masterVolume;
             reloadSound.volume = 0.5 * masterVolume;
             nightAmbience.volume = 0.6 * masterVolume;
-            
+
             saveSettings();
         }
 
@@ -2584,11 +2584,11 @@
             if (isReloading || currentAmmo === maxAmmo) return;
             isReloading = true;
             showNotification('RELOADING...');
-            
+
             // Воспроизводим звук перезарядки
             reloadSound.currentTime = 0;
             reloadSound.play().catch(e => console.log('Reload sound failed:', e));
-            
+
             // Запускаем анимацию перезарядки
             weaponAnimation.startReload();
 
@@ -2597,7 +2597,7 @@
                 isReloading = false;
                 updateAmmoDisplay();
                 showNotification('RELOADED');
-                
+
                 // Завершаем анимацию перезарядки (синхронно с reloadDuration = 2.0 сек)
                 weaponAnimation.endReload();
             }, 2000);
@@ -2676,7 +2676,7 @@
             // Проверка земли - луч вниз из позиции ног
             const footPosition = position.clone();
             footPosition.y = position.y - playerHeight + 0.1; // Начинаем чуть выше ног
-            
+
             collisionDownRay.set(footPosition, new THREE.Vector3(0, -1, 0));
             collisionDownRay.far = 0.3; // Небольшое расстояние для проверки земли
             const floorIntersects = collisionDownRay.intersectObjects(collidableObjects, true);
@@ -2685,7 +2685,7 @@
             if (floorIntersects.length > 0) {
                 const floorY = floorIntersects[0].point.y;
                 const distanceToFloor = footPosition.y - floorY;
-                
+
                 // Если расстояние до земли меньше порога - считаем что на земле
                 if (distanceToFloor <= groundThreshold) {
                     onGround = true;
@@ -2693,7 +2693,7 @@
                     state.velocity.y = Math.max(0, state.velocity.y);
                 }
             }
-            
+
             // Также проверяем абсолютную высоту - если ниже уровня земли, то на земле
             if (position.y <= playerHeight + 0.05) {
                 onGround = true;
@@ -2702,7 +2702,7 @@
                 }
                 state.velocity.y = Math.max(0, state.velocity.y);
             }
-            
+
             // Устанавливаем canJump только если на земле И вертикальная скорость близка к 0
             if (onGround && state.velocity.y < 0.5) {
                 state.canJump = true;
@@ -2746,11 +2746,11 @@
             gunModel.visible = true;
 
             weaponSway.init(mouseEuler.y, mouseEuler.x);
-            
+
             // Устанавливаем базовую позицию ADS равной позиции viewmodel
             ads.basePosition.copy(viewmodel.position);
             ads.baseRotation.copy(viewmodel.rotation);
-            
+
             console.log('Gun model loaded');
         }, undefined, function(error) {
             console.error('Error loading gun model:', error);
@@ -2779,10 +2779,10 @@
             shotgunModel.position.set(0.0, -0.0, -0.3);   // <-- ПОЗИЦИЯ (у правого бока)
 
             shotgunContainer.add(shotgunModel);
-            
+
             // По умолчанию дробовик скрыт
             shotgunModel.visible = false;
-            
+
             console.log('Shotgun model loaded');
         }, undefined, function(error) {
             console.error('Error loading shotgun model:', error);
@@ -2814,11 +2814,11 @@
             debugMode: false,
             culledCount: 0,
             totalCount: 0,
-            
+
             init: function() {
                 console.log('Occlusion culling initialized with distance:', this.cullDistance);
             },
-            
+
             addMesh: function(mesh) {
                 if (mesh.isMesh) {
                     // Вычисляем bounding sphere для быстрой проверки расстояния
@@ -2828,7 +2828,7 @@
                     this.meshesToCull.push(mesh);
                 }
             },
-            
+
             update: function(camera) {
                 if (!this.enabled) {
                     // Показываем всё, если отключено
@@ -2837,63 +2837,63 @@
                     });
                     return;
                 }
-                
+
                 this.culledCount = 0;
                 this.totalCount = this.meshesToCull.length;
-                
+
                 // Обновляем фрустум
                 this.projScreenMatrix.multiplyMatrices(
                     camera.projectionMatrix,
                     camera.matrixWorldInverse
                 );
                 this.frustum.setFromProjectionMatrix(this.projScreenMatrix);
-                
+
                 const cameraPosition = camera.position;
                 const cullDistSq = this.cullDistance * this.cullDistance;
-                
+
                 for (let i = 0; i < this.meshesToCull.length; i++) {
                     const mesh = this.meshesToCull[i];
                     let shouldShow = true;
-                    
+
                     // 1. Проверяем расстояние до камеры (только очень далекие объекты)
                     const meshPosition = mesh.getWorldPosition(new THREE.Vector3());
                     const distSq = meshPosition.distanceToSquared(cameraPosition);
-                    
+
                     if (distSq > cullDistSq) {
                         shouldShow = false;
                     }
-                    
+
                     // 2. Проверяем фрустум (только если объект в пределах расстояния)
                     if (shouldShow && mesh.geometry.boundingSphere) {
                         const worldSphere = mesh.geometry.boundingSphere.clone();
                         worldSphere.applyMatrix4(mesh.matrixWorld);
-                        
+
                         if (!this.frustum.intersectsSphere(worldSphere)) {
                             shouldShow = false;
                         }
                     }
-                    
+
                     // Применяем видимость
                     if (mesh.visible !== shouldShow) {
                         mesh.visible = shouldShow;
                     }
-                    
+
                     if (!shouldShow) {
                         this.culledCount++;
                     }
                 }
-                
+
                 // Отладка
                 if (this.debugMode && this.totalCount > 0) {
                     console.log(`Culling: ${this.culledCount}/${this.totalCount} meshes hidden (${Math.round(this.culledCount/this.totalCount*100)}%)`);
                 }
             }
         };
-        
+
         gltfLoader.load('placee/scene.gltf', function(gltf) {
             const model = gltf.scene;
             const lampPositions = [];
-            
+
             model.traverse(function(child) {
                 if (child.isMesh) {
                     child.castShadow = true;
@@ -2901,13 +2901,13 @@
                     collidableObjects.push(child);
                     // Добавляем меш в систему occlusion culling
                     occlusionCulling.addMesh(child);
-                    
+
                     // Ищем лампы/фонари в модели по имени или материалу
                     const name = child.name.toLowerCase();
-                    if (name.includes('lamp') || name.includes('light') || name.includes('фонарь') || 
+                    if (name.includes('lamp') || name.includes('light') || name.includes('фонарь') ||
                         name.includes('свет') || name.includes('lantern') || name.includes('street') ||
                         (child.material && child.material.emissive && child.material.emissive.getHex() > 0x555555)) {
-                        
+
                         const worldPos = new THREE.Vector3();
                         child.getWorldPosition(worldPos);
                         lampPositions.push({
@@ -2917,15 +2917,15 @@
                     }
                 }
             });
-            
+
             scene.add(model);
             modelLoaded = true;
             occlusionCulling.init();
             console.log('Placee model loaded, lamps found:', lampPositions.length);
-            
+
             // Удалено: искусственное освещение ламп (теперь только дневной свет с неба)
             console.log('Lamps found but no artificial lights added - using daylight only');
-            
+
             // Если ламп не найдено, используем стандартные позиции
             if (lampPositions.length === 0) {
                 console.log('No lamps found in model, using default positions');
@@ -3076,13 +3076,13 @@
                     // Вычисляем расстояние от центра для краевых эффектов
                     float distFromCenter = length(vUv - 0.5);
                     float edgeFactor = smoothstep(0.3, 0.8, distFromCenter);
-                    
+
                     // Динамическая дисторсия на основе скорости мыши
                     float dynamicDistortion = distortion + mouseVelocity * 0.1;
-                    
+
                     // Применяем дисторсию с усилением по краям
                     vec2 distortedUv = barrelDistortion(vUv, dynamicDistortion, edgeFactor * 0.15);
-                    
+
                     // Добавляем легкую рябь (особенно по краям) - увеличена на 20% (с 0.0018 до 0.00216)
                     distortedUv = ripple(distortedUv, time, 0.00216 * edgeFactor);
 
@@ -3104,13 +3104,13 @@
                     float b = texture2D(tDiffuse, distortedUv - vec2(aberrX, aberrY)).b;
 
                     vec3 color = vec3(r, g, b);
-                    
+
                     // Легкий серый фильтр (bodycam стиль) - уменьшен для дневного света
                     color = mix(color, vec3(dot(color, vec3(0.299, 0.587, 0.114))), 0.1);
-                    
+
                     // Цветовая коррекция (дневной свет - более тёплый)
                     color *= vec3(1.02, 1.0, 0.96);
-                    
+
                     // Контраст - уменьшен для дневного освещения
                     color = (color - 0.5) * 1.08 + 0.5;
 
@@ -3209,12 +3209,12 @@
         function toggleFlashlight() {
             flashlight.enabled = !flashlight.enabled;
             const isVisible = flashlight.enabled;
-            
+
             flashlight.spotLight.visible = isVisible;
             flashlight.pointLight.visible = isVisible;
             flashlight.glow.visible = isVisible;
             flashlight.dustParticles.visible = isVisible;
-            
+
             showNotification(isVisible ? 'ФОНАРЬ ВКЛЮЧЕН' : 'ФОНАРЬ ВЫКЛЮЧЕН');
             console.log('Flashlight:', isVisible ? 'ON' : 'OFF');
         }
@@ -3222,7 +3222,7 @@
         // Функция убирания/доставания пистолета
         function toggleGunHolster() {
             isGunHolstered = !isGunHolstered;
-            
+
             if (isGunHolstered) {
                 // Прячем пистолет
                 gunModel.visible = false;
@@ -3450,13 +3450,13 @@
         // Click to lock pointer and start game
         renderer.domElement.addEventListener('click', (e) => {
             e.preventDefault();
-            
+
             if (!document.pointerLockElement && !isPointerLockRequested) {
                 isPointerLockRequested = true;
-                renderer.domElement.requestPointerLock({ 
+                renderer.domElement.requestPointerLock({
                     unadjustedMovement: true
                 });
-                
+
                 setTimeout(() => {
                     isPointerLockRequested = false;
                 }, 100);
@@ -3473,10 +3473,10 @@
 
         document.addEventListener('mousemove', (e) => {
             if (document.pointerLockElement !== renderer.domElement) return;
-            
+
             const movementX = e.movementX || e.mozMovementX || 0;
             const movementY = e.movementY || e.mozMovementY || 0;
-            
+
             const currentSens = getCurrentMouseSensitivity();
             mouseEuler.y -= movementX * currentSens;
             mouseEuler.x -= movementY * currentSens;
@@ -3515,7 +3515,7 @@
             const staminaContainer = document.getElementById('stamina-container');
             const sprintIndicator = document.getElementById('sprint-indicator');
             const lensBorder = document.getElementById('lens-border');
-            
+
             if (cinemaMode) {
                 // Скрываем HUD
                 hud.style.display = 'none';
@@ -3564,7 +3564,7 @@
                 toggleWeapon();
             }
         });
-        
+
         // Обработчик для перезарядки дробовика (клавиша R, но только если дробовик активен)
         document.addEventListener('keydown', (e) => {
             if (e.code === 'KeyR' && isShotgunActive && !e.repeat) {
@@ -3644,7 +3644,7 @@
 
                 // Determine if we can sprint (enough stamina)
                 const canSprint = stamina.current > stamina.minSprint && state.isSprinting;
-                
+
                 // Calculate current speed based on sprint state
                 const targetSpeed = canSprint ? movement.sprintSpeed : movement.walkSpeed;
                 movement.currentSpeed += (targetSpeed - movement.currentSpeed) * Math.min(1, movement.sprintAcceleration * delta);
@@ -3743,13 +3743,13 @@
 
             // Update screen shake effect
             screenShake.update(delta);
-            
+
             // Update muzzle flash effect
             muzzleFlash.update(delta);
-            
+
             // Update weapon sway/inertia system with enhanced parameters
             weaponSway.update(delta, mouseEuler.y, mouseEuler.x, isJumping, state.isSprinting && isMoving, stamina.current);
-            
+
             // Update weapon animation system (holster/reload)
             weaponAnimation.update(delta);
 
@@ -3780,7 +3780,7 @@
                                 }
                             });
                         }
-                        
+
                         if (hitEnemy) {
                             // Попадание во врага - красный хитмаркер + дамаг
                             checkEnemyHit(bulletPrevPos, bulletDir);
@@ -3824,7 +3824,7 @@
                                 }
                             });
                         }
-                        
+
                         if (hitEnemyPellet) {
                             shotgunHitEnemy = true;
                             // Попадание во врага
@@ -3850,28 +3850,28 @@
                 // Базовая позиция дробовика
                 const shotgunBasePos = new THREE.Vector3(0.0, -0.0, -0.3);
                 const shotgunBaseRot = new THREE.Euler(-Math.PI / 45, Math.PI / -1, 0);
-                
+
                 // Вычисляем смещения на основе weaponSway (те же что и для пистолета)
                 const swayPos = weaponSway.swayOffset.clone();
                 const swayRot = weaponSway.swayRotOffset.clone();
-                
+
                 // Целевая позиция с учётом покачиваний
                 const targetPos = new THREE.Vector3(
                     shotgunBasePos.x + swayPos.x,
                     shotgunBasePos.y + swayPos.y,
                     shotgunBasePos.z + swayPos.z
                 );
-                
+
                 const targetRot = new THREE.Euler(
                     shotgunBaseRot.x + swayRot.x,
                     shotgunBaseRot.y + swayRot.y,
                     shotgunBaseRot.z + swayRot.z
                 );
-                
+
                 // Плавная интерполяция позиции
                 const swayLerpFactor = 1 - Math.exp(-weaponSway.followSpeed * delta);
                 shotgunContainer.position.lerp(targetPos, swayLerpFactor);
-                
+
                 shotgunContainer.rotation.x += (targetRot.x - shotgunContainer.rotation.x) * swayLerpFactor;
                 shotgunContainer.rotation.y += (targetRot.y - shotgunContainer.rotation.y) * swayLerpFactor;
                 shotgunContainer.rotation.z += (targetRot.z - shotgunContainer.rotation.z) * swayLerpFactor;
@@ -3880,37 +3880,37 @@
 
             // Occlusion culling update
             occlusionCulling.update(camera);
-            
+
             // Анимация частиц пыли - бесконечный поток справа налево
             streetLights.forEach(light => {
                 if (light.type === 'dust') {
                     const positions = light.mesh.geometry.attributes.position.array;
                     const velocities = light.velocities;
                     const baseX = light.mesh.userData.originalY; // Базовая X позиция
-                    
+
                     for (let i = 0; i < positions.length; i += 3) {
                         positions[i] += velocities[i];     // X - движение влево
                         positions[i + 1] += velocities[i + 1]; // Y - движение вверх
                         positions[i + 2] += velocities[i + 2]; // Z - небольшой дрейф
-                        
+
                         // Если частица улетела влево за границу - телепортируем справа
                         if (positions[i] < baseX - 8) {
                             positions[i] = baseX + 4; // Появляется справа
                             positions[i + 1] = baseX - Math.random() * 4; // Случайная высота
                             positions[i + 2] = (Math.random() - 0.5) * 2; // Случайный Z
                         }
-                        
+
                         // Если частица улетела слишком высоко - сбрасываем
                         if (positions[i + 1] > baseX + 2) {
                             positions[i + 1] = baseX - Math.random() * 3;
                         }
                     }
-                    
+
                     light.mesh.geometry.attributes.position.needsUpdate = true;
                 }
             });
-            
-            
+
+
             // === ПОЛНОЕ УДАЛЕНИЕ TУМАНА ПРИ ВКЛЮЧЕННОМ ФОНАРЕ ===
             // Когда фонарь включен, полностью убираем туман чтобы не было серой пелены
             if (flashlight.enabled) {
@@ -3919,12 +3919,12 @@
             } else {
                 targetFogDensity = originalFogDensity;
             }
-            
+
             // Плавное изменение плотности тумана
             currentFogDensity += (targetFogDensity - currentFogDensity) * delta * 2;
             scene.fog.density = currentFogDensity;
-            
-            
+
+
             updateTransition();
             postMaterial.uniforms.time.value = elapsed;
             // Обновляем скорость мыши для динамической дисторсии
@@ -3948,7 +3948,7 @@
             renderer.clear(); // очищаем экранный буфер
             postMaterial.uniforms.tDiffuse.value = renderTarget.texture;
             renderer.render(postScene, postCamera);
-            
+
             // Принудительно сообщаем браузеру, что контекст активен
             renderer.resetState();
         }
@@ -4005,7 +4005,7 @@
         const policeHUD = {
             isOpen: false,
             glitchTimeout: null,
-            
+
             init() {
                 // Listen for TAB key
                 document.addEventListener('keydown', (e) => {
@@ -4014,15 +4014,15 @@
                         this.toggle();
                     }
                 });
-                
+
                 // Start random glitch effect
                 this.startGlitchEffect();
-                
+
                 // Update time
                 this.updateTime();
                 setInterval(() => this.updateTime(), 1000);
             },
-            
+
             toggle() {
                 if (this.isOpen) {
                     this.close();
@@ -4030,26 +4030,26 @@
                     this.open();
                 }
             },
-            
+
             open() {
                 this.isOpen = true;
                 const overlay = document.getElementById('police-hud-overlay');
                 const flash = document.getElementById('hud-entrance-flash');
-                
+
                 overlay.classList.add('active');
                 flash.classList.add('animate');
-                
+
                 // Reset animations
                 this.resetAnimations();
-                
+
                 // Show data rows sequentially
                 this.showDataRows();
-                
+
                 // Exit pointer lock when HUD is open
                 if (document.pointerLockElement) {
                     document.exitPointerLock();
                 }
-                
+
                 // Remove flash after animation
                 setTimeout(() => {
                     flash.classList.remove('animate');
@@ -4057,13 +4057,13 @@
                     flash.style.display = 'none';
                 }, 1500);
             },
-            
+
             close() {
                 this.isOpen = false;
                 const overlay = document.getElementById('police-hud-overlay');
                 overlay.classList.remove('active');
                 this.resetAnimations();
-                
+
                 // Re-request pointer lock when closing HUD
                 setTimeout(() => {
                     if (document.getElementById('game-settings-overlay').style.display !== 'flex') {
@@ -4071,7 +4071,7 @@
                     }
                 }, 100);
             },
-            
+
             resetAnimations() {
                 // Reset all animated elements
                 const rows = document.querySelectorAll('.hud-data-row');
@@ -4081,7 +4081,7 @@
                     el.style.transform = 'translateX(20px)';
                 });
             },
-            
+
             showDataRows() {
                 const rows = [
                     { id: 'hud-row-1', delay: 2500 },
@@ -4091,7 +4091,7 @@
                     { id: 'hud-row-5', delay: 3700 },
                     { id: 'hud-row-6', delay: 4000 }
                 ];
-                
+
                 rows.forEach(row => {
                     setTimeout(() => {
                         const el = document.getElementById(row.id);
@@ -4101,7 +4101,7 @@
                     }, row.delay);
                 });
             },
-            
+
             startGlitchEffect() {
                 // Random VHS glitch every 5-10 seconds
                 const triggerGlitch = () => {
@@ -4109,24 +4109,24 @@
                         this.glitchTimeout = setTimeout(triggerGlitch, 5000 + Math.random() * 5000);
                         return;
                     }
-                    
+
                     const vhsGlitch = document.getElementById('hud-vhs-glitch');
                     const chromatic = document.getElementById('hud-chromatic');
-                    
+
                     vhsGlitch.classList.add('active');
                     chromatic.classList.add('active');
-                    
+
                     setTimeout(() => {
                         vhsGlitch.classList.remove('active');
                         chromatic.classList.remove('active');
                     }, 300);
-                    
+
                     this.glitchTimeout = setTimeout(triggerGlitch, 5000 + Math.random() * 5000);
                 };
-                
+
                 setTimeout(triggerGlitch, 5000);
             },
-            
+
             updateTime() {
                 const timeEl = document.getElementById('hud-current-time');
                 if (timeEl) {
@@ -4135,7 +4135,7 @@
                 }
             }
         };
-        
+
         // Initialize Police HUD
         policeHUD.init();
 
@@ -4146,13 +4146,13 @@
             hudIris: null,
             hudPupil: null,
             hudVeins: null,
-            
+
             // Tracking state - следим за направлением движения (WASD)
             targetX: 0,
             targetY: 0,
             currentX: 0,
             currentY: 0,
-            
+
             // Stress state
             stressLevel: 0, // 0-100
             shootCount: 0,
@@ -4160,70 +4160,70 @@
             isAngry: false,
             angerLevel: 0, // 0-100
             oldManVisible: false,
-            
+
             // Blink state
             blinkTimer: null,
             isBlinking: false,
-            
+
             // Limits for iris movement
             maxOffset: 12,
-            
+
             init() {
                 // HUD eye tracker (bottom left square)
                 this.hudElement = document.getElementById('eye-tracker-hud');
                 this.hudIris = this.hudElement.querySelector('.iris');
                 this.hudPupil = this.hudElement.querySelector('.pupil');
                 this.hudVeins = this.hudElement.querySelector('.eye-veins');
-                
+
                 // Track movement direction (WASD)
                 // Направление взгляда следует за направлением движения
-                
+
                 // Track shooting
                 this.setupShootTracking();
-                
+
                 // Random blinking
                 this.startBlinking();
-                
+
                 // Update loop
                 this.update();
-                
+
                 console.log('Eye tracker initialized (HUD - direction indicator)');
             },
-            
+
             trackMovementDirection() {
                 // Глаз смотрит туда, куда повёрнута камера (поворот мыши)
                 // Используем направление взгляда камеры (yaw и pitch)
-                
+
                 const yaw = mouseEuler.y;
                 const pitch = mouseEuler.x;
-                
+
                 // Преобразуем угол поворота камеры в смещение для радужки
                 // yaw (горизонтальный поворот) - влияет на X
                 // pitch (вертикальный поворот) - влияет на Y
-                
+
                 // Нормализуем углы к диапазону [-PI, PI]
                 let normalizedYaw = yaw % (Math.PI * 2);
                 if (normalizedYaw > Math.PI) normalizedYaw -= Math.PI * 2;
                 if (normalizedYaw < -Math.PI) normalizedYaw += Math.PI * 2;
-                
+
                 // Преобразуем углы в смещения (максимальное отклонение при повороте на 90 градусов)
                 const yawFactor = Math.max(-1, Math.min(1, normalizedYaw / (Math.PI / 2)));
                 const pitchFactor = Math.max(-1, Math.min(1, pitch / (Math.PI / 2)));
-                
+
                 // Когда игрок поворачивает камеру вправо - глаз смотрит вправо
                 // Когда игрок поворачивает камеру вверх - глаз смотрит вверх
                 this.targetX = yawFactor * this.maxOffset;
                 this.targetY = -pitchFactor * this.maxOffset;
             },
-            
+
             setupShootTracking() {
                 // Track shots fired
                 const originalShoot = shoot;
                 const self = this;
-                
+
                 // We'll hook into the shoot function by listening for ammo changes
                 let lastAmmo = currentAmmo;
-                
+
                 setInterval(() => {
                     if (currentAmmo < lastAmmo) {
                         self.onShoot();
@@ -4231,43 +4231,43 @@
                     lastAmmo = currentAmmo;
                 }, 50);
             },
-            
+
             onShoot() {
                 this.shootCount++;
                 this.stressLevel = Math.min(100, this.stressLevel + 8);
-                
+
                 // Reset shoot counter timer
                 clearTimeout(this.shootTimer);
                 this.shootTimer = setTimeout(() => {
                     this.shootCount = 0;
                 }, 2000);
-                
+
                 // Heavy shooting triggers anger
                 if (this.shootCount >= 5) {
                     this.triggerAnger('shooting');
                 }
             },
-            
+
             triggerAnger(reason) {
                 this.isAngry = true;
                 this.angerLevel = Math.min(100, this.angerLevel + 30);
                 this.element.classList.add('angry');
-                
+
                 // Show notification
                 if (reason === 'oldman') {
                     showNotification('⚠ ОБЪЕКТ ОБНАРУЖЕН ⚠');
                 }
-                
+
                 // Auto-decay anger
                 setTimeout(() => {
                     this.angerDecay();
                 }, 3000);
             },
-            
+
             angerDecay() {
                 const decayInterval = setInterval(() => {
                     this.angerLevel = Math.max(0, this.angerLevel - 2);
-                    
+
                     if (this.angerLevel <= 0) {
                         this.isAngry = false;
                         this.element.classList.remove('angry', 'intense');
@@ -4279,7 +4279,7 @@
                     }
                 }, 100);
             },
-            
+
             // Detect old man (NPC) - simulation for now
             detectOldMan() {
                 // This would be connected to actual NPC detection in the game
@@ -4287,55 +4287,55 @@
                 if (!this.oldManVisible && Math.random() < 0.001) {
                     this.oldManVisible = true;
                     this.triggerAnger('oldman');
-                    
+
                     setTimeout(() => {
                         this.oldManVisible = false;
                     }, 5000);
                 }
             },
-            
+
             startBlinking() {
                 const blink = () => {
                     this.element.classList.add('blinking');
                     this.isBlinking = true;
-                    
+
                     setTimeout(() => {
                         this.element.classList.remove('blinking');
                         this.isBlinking = false;
-                        
+
                         // Random interval between blinks (2-6 seconds)
                         const nextBlink = 2000 + Math.random() * 4000;
                         this.blinkTimer = setTimeout(blink, nextBlink);
                     }, 150);
                 };
-                
+
                 // Start blinking
                 this.blinkTimer = setTimeout(blink, 3000);
             },
-            
+
             update() {
                 requestAnimationFrame(() => this.update());
-                
+
                 // Smooth iris movement
                 this.currentX += (this.targetX - this.currentX) * 0.15;
                 this.currentY += (this.targetY - this.currentY) * 0.15;
-                
+
                 // Apply iris position
                 if (this.iris) {
                     this.iris.style.transform = `translate(calc(-50% + ${this.currentX}px), calc(-50% + ${this.currentY}px))`;
                 }
-                
+
                 // Update stress/veins visibility
                 const stressFactor = this.stressLevel / 100;
                 if (this.veins) {
                     this.veins.style.opacity = stressFactor * 0.8;
                 }
-                
+
                 // Stress decay
                 if (this.stressLevel > 0 && this.shootCount === 0) {
                     this.stressLevel = Math.max(0, this.stressLevel - 0.3);
                 }
-                
+
                 // Pupil dilation based on anger
                 if (this.pupil) {
                     if (this.angerLevel > 30) {
@@ -4344,15 +4344,15 @@
                         this.pupil.classList.remove('dilated');
                     }
                 }
-                
+
                 // Check for old man detection
                 this.detectOldMan();
             }
         };
-        
+
         // Initialize eye tracker
         eyeTracker.init();
-        
+
         // Debug function to test anger (press F key)
         document.addEventListener('keydown', (e) => {
             if (e.key === 'f' || e.key === 'F') {
@@ -4365,7 +4365,8 @@
         let enemyAI = null;
         let oldManModel = null;
         let oldManHealth = 100;
-        
+        let oldManMixer = null;
+
         // Состояние игрока для ИИ
         const playerState = {
             flashlightOn: false,
@@ -4383,7 +4384,7 @@
 
         // Загрузка GLTF модели старика (OLD MAN PSX)
         let oldManGLTFLoaded = false;
-        
+
         // ===== НОВЫЕ ПАРАМЕТРЫ СПАВНА ВРАГА =====
         const enemySpawnConfig = {
             // Позиция спавна - новая локация (у здания/двора)
@@ -4393,10 +4394,10 @@
             // Включить случайный спавн
             useRandomSpawn: false
         };
-        
+
         function getEnemySpawnPosition() {
             if (enemySpawnConfig.useRandomSpawn) {
-                const distance = enemySpawnConfig.randomSpawnDistance.min + 
+                const distance = enemySpawnConfig.randomSpawnDistance.min +
                     Math.random() * (enemySpawnConfig.randomSpawnDistance.max - enemySpawnConfig.randomSpawnDistance.min);
                 const angle = Math.random() * Math.PI * 2;
                 const playerPos = camera.position;
@@ -4408,25 +4409,32 @@
             }
             return enemySpawnConfig.spawnPosition.clone();
         }
-        
+
         function loadOldManModel() {
             gltfLoader.load(
                 'old man концовка игры/scene.gltf',
                 function(gltf) {
                     oldManModel = gltf.scene;
                     oldManModel.scale.set(1, 1, 1);
-                    
+
                     // Используем новую позицию спавна
                     const spawnPos = getEnemySpawnPosition();
                     oldManModel.position.copy(spawnPos);
-                    
+
                     oldManModel.castShadow = true;
                     oldManModel.receiveShadow = true;
-                    
+
                     // Включаем модель в сцену
                     scene.add(oldManModel);
                     oldManGLTFLoaded = true;
-                    
+
+                    // Настройка анимаций
+                    oldManMixer = new THREE.AnimationMixer(oldManModel);
+                    if (gltf.animations && gltf.animations.length > 0) {
+                        const action = oldManMixer.clipAction(gltf.animations[0]);
+                        action.play();
+                    }
+
                     // Добавляем меш в collidableObjects для системы коллизий ИИ
                     oldManModel.traverse(function(child) {
                         if (child.isMesh) {
@@ -4436,9 +4444,9 @@
                             collidableObjects.push(child);
                         }
                     });
-                    
+
                     console.log('OLD MAN PSX GLTF model loaded successfully at position:', spawnPos);
-                    
+
                     // Инициализируем ИИ после загрузки модели
                     initEnemyAI();
                 },
@@ -4455,11 +4463,11 @@
                 }
             );
         }
-        
+
         // Создание модели старика (простая геометрия, фоллбэк если GLTF не загрузится)
         function createOldManModel() {
             const oldManGroup = new THREE.Group();
-            
+
             // Тело
             const bodyGeometry = new THREE.CapsuleGeometry(0.3, 1.2, 4, 8);
             const bodyMaterial = new THREE.MeshLambertMaterial({ color: 0x5a4a3a });
@@ -4467,7 +4475,7 @@
             body.position.y = 0.9;
             body.castShadow = true;
             oldManGroup.add(body);
-            
+
             // Голова
             const headGeometry = new THREE.SphereGeometry(0.2, 8, 8);
             const headMaterial = new THREE.MeshLambertMaterial({ color: 0xd4a574 });
@@ -4476,37 +4484,37 @@
             head.name = 'Head';
             head.castShadow = true;
             oldManGroup.add(head);
-            
+
             // Руки
             const armGeometry = new THREE.CapsuleGeometry(0.08, 0.6, 4, 8);
             const armMaterial = new THREE.MeshLambertMaterial({ color: 0x5a4a3a });
-            
+
             const leftArm = new THREE.Mesh(armGeometry, armMaterial);
             leftArm.position.set(-0.45, 1.0, 0);
             leftArm.rotation.z = 0.3;
             leftArm.castShadow = true;
             oldManGroup.add(leftArm);
-            
+
             const rightArm = new THREE.Mesh(armGeometry, armMaterial);
             rightArm.position.set(0.45, 1.0, 0);
             rightArm.rotation.z = -0.3;
             rightArm.castShadow = true;
             oldManGroup.add(rightArm);
-            
+
             // Ноги
             const legGeometry = new THREE.CapsuleGeometry(0.1, 0.7, 4, 8);
             const legMaterial = new THREE.MeshLambertMaterial({ color: 0x3a3a3a });
-            
+
             const leftLeg = new THREE.Mesh(legGeometry, legMaterial);
             leftLeg.position.set(-0.15, 0.35, 0);
             leftLeg.castShadow = true;
             oldManGroup.add(leftLeg);
-            
+
             const rightLeg = new THREE.Mesh(legGeometry, legMaterial);
             rightLeg.position.set(0.15, 0.35, 0);
             rightLeg.castShadow = true;
             oldManGroup.add(rightLeg);
-            
+
             return oldManGroup;
         }
 
@@ -4520,7 +4528,7 @@
                 { x: 10, y: 0, z: -10 },
                 { x: 0, y: 0, z: 15 }
             ];
-            
+
             // Инициализируем ИИ
             if (typeof EnemyAI !== 'undefined') {
                 EnemyAI.init(oldManModel, patrolPoints, collidableObjects);
@@ -4541,11 +4549,11 @@
         // Обработка попадания во врага - ХИТБОКС В ПОЛНЫЙ РОСТ ДО ГОЛОВЫ
         function checkEnemyHit(bulletPosition, bulletDirection) {
             if (!oldManModel || !enemyAI) return false;
-            
+
             // Используем raycast для более точного определения попадания
             const hitRaycaster = new THREE.Raycaster(bulletPosition, bulletDirection);
             hitRaycaster.far = 3.0; // Увеличенная дистанция проверки попадания
-            
+
             // Проверяем попадание во ВСЕ части модели врага (включая голову)
             const allEnemyMeshes = [];
             oldManModel.traverse(function(child) {
@@ -4553,41 +4561,42 @@
                     allEnemyMeshes.push(child);
                 }
             });
-            
+
             // Если нет дочерних мешей, проверяем саму модель
             const targetsToCheck = allEnemyMeshes.length > 0 ? allEnemyMeshes : [oldManModel];
             const enemyHits = hitRaycaster.intersectObjects(targetsToCheck, true);
-            
+
             if (enemyHits.length > 0) {
                 const hitPoint = enemyHits[0].point;
                 const hitDistance = enemyHits[0].distance;
                 const hitObject = enemyHits[0].object;
-                
+
                 // Определяем, попали ли в голову (для увеличенного урона)
                 const isHeadshot = hitObject.name && hitObject.name.toLowerCase().includes('head');
-                
+
                 // Урон: в голову - 50, в тело - 25
                 const damage = isHeadshot ? 50 : 25;
-                
+
                 // Попали во врага! (в любую часть тела)
+                enemyAI.createHitmarker(); // Explicitly create hitmarker on gun hit
                 enemyAI.takeDamage(damage, hitPoint);
                 oldManHealth -= damage;
-                
+
                 // Создаём эффект попадания (искра)
-                const hitEffect = new THREE.PointLight(0xff0000, 2, 3);
+                const hitEffect = new THREE.PointLight(0xffffff, 5, 3); // Flash of white light for extra visibility
                 hitEffect.position.copy(hitPoint);
                 scene.add(hitEffect);
                 setTimeout(() => scene.remove(hitEffect), 100);
-                
+
                 // Создаём след крови в точке попадания
                 enemyAI.createBloodStain(hitPoint, 0.2 + Math.random() * 0.2);
-                
+
                 // Применяем физический импульс от попадания
                 if (enemyAI && enemyAI.applyImpulse) {
                     const hitDirection = bulletDirection.clone().normalize();
                     enemyAI.applyImpulse(hitDirection, 50); // Сила отталкивания
                 }
-                
+
                 // Создаём кровавый след
                 if (Math.random() > 0.5) {
                     const trailStart = oldManModel.position.clone();
@@ -4598,9 +4607,9 @@
                     ));
                     enemyAI.createBloodTrail(trailStart, trailEnd, 3);
                 }
-                
+
                 console.log(`Enemy hit at distance ${hitDistance.toFixed(2)}m! Health: ${oldManHealth}`);
-                
+
                 if (oldManHealth <= 0) {
                     console.log('Enemy defeated!');
                     showNotification('ВРАГ УНИЧТОЖЕН');
@@ -4612,21 +4621,22 @@
                         }
                     });
                 }
-                
+
                 return true;
             }
-            
+
             // Фоллбэк - проверка по расстоянию (если raycast не сработал)
             const distance = bulletPosition.distanceTo(oldManModel.position);
             if (distance < 1.5) {
                 const hitPosition = bulletPosition.clone();
+                enemyAI.createHitmarker(); // Explicitly create hitmarker on gun hit
                 enemyAI.takeDamage(25, hitPosition);
                 oldManHealth -= 25;
-                
+
                 console.log(`Enemy hit (fallback)! Health: ${oldManHealth}`);
                 return true;
             }
-            
+
             return false;
         }
 
@@ -4664,7 +4674,7 @@
             playerState.flashlightOn = flashlight.enabled;
             playerState.inDark = !flashlight.enabled && !isIndoors;
             playerState.currentSound = getPlayerSound();
-            
+
             // Устанавливаем звук для ИИ
             if (enemyAI && isMoving) {
                 enemyAI.setPlayerSound(playerState.currentSound);
@@ -4694,10 +4704,13 @@
 
         // Обновление ИИ врага в основном цикле анимации
         const enemyUpdateInterval = setInterval(() => {
+            if (oldManMixer) {
+                oldManMixer.update(0.05);
+            }
             if (enemyAI && oldManModel) {
                 const playerPos = camera.position.clone();
                 enemyAI.update(0.016, playerPos, playerState);
-                
+
                 // Обновляем eye tracker на основе состояния врага
                 if (enemyAI.isPlayerVisible()) {
                     eyeTracker.oldManVisible = true;
